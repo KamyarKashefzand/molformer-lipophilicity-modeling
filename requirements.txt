@@ -1,0 +1,12 @@
+# Core training stack
+torch>=2.6.0
+transformers>=4.50.0
+datasets>=3.3.2
+
+# Data handling and metrics
+numpy>=1.26.4
+pandas>=2.2.3
+scikit-learn>=1.6.1
+
+# Progress reporting
+tqdm>=4.67.1
